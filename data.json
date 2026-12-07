@@ -1,8 +1,8 @@
 {
  "temp": {
-  "now": "0.6",
-  "max": "0.6",
-  "maxT": "10:14",
+  "now": "0.7",
+  "max": "0.7",
+  "maxT": "10:15",
   "min": "-3.5",
   "minT": "6:37",
   "mMax": "10.3",
@@ -39,32 +39,48 @@
   "min": "1035.0",
   "minT": "6:17",
   "mMax": "1036.3",
-  "mMin": "1028.9"
+  "mMin": "1028.9",
+  "yMax": "1036.3",
+  "yMin": "986.7"
+ },
+ "heat": {
+  "now": "0.6",
+  "max": "0.6",
+  "maxT": "10:08",
+  "mMax": "10.0",
+  "yMax": "50.0"
+ },
+ "chill": {
+  "now": "0.7",
+  "min": "-3.9",
+  "minT": "3:34",
+  "mMax": "-5.0",
+  "yMax": "-7.2"
  },
  "rain": {
-  "now": null,
-  "event": null,
-  "month": null,
-  "year": null
+  "now": "0.0",
+  "event": "0.0",
+  "month": "0.5",
+  "year": "717.3"
  },
  "rate": {
-  "now": null,
-  "max": null,
-  "hour": null,
-  "year": null
+  "now": "0.0",
+  "max": "0.0",
+  "hour": "0.0",
+  "year": "292.6"
  },
  "wind": {
-  "now": null,
-  "dir": null,
-  "max": null,
-  "maxT": null,
-  "avg": null,
-  "gustM": null,
-  "gustY": null
+  "now": "0.0",
+  "dir": "SSW",
+  "max": "6.4",
+  "maxT": "3:28",
+  "avg": "0.0",
+  "gustM": "14.5",
+  "gustY": "70.8"
  },
- "time": "10:12",
+ "time": "10:13",
  "date": "07/12/26",
  "sunrise": "7:51",
  "sunset": "16:40",
- "fetched": "2026-12-07T09:13:20+00:00"
+ "fetched": "2026-12-07T09:14:17+00:00"
 }
