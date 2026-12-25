@@ -39,48 +39,32 @@
   "min": "1019.5",
   "minT": "1:47",
   "mMax": "1036.4",
-  "mMin": "997.0",
-  "yMax": "1036.4",
-  "yMin": "986.7"
- },
- "heat": {
-  "now": "-0.3",
-  "max": "1.1",
-  "maxT": "0:00",
-  "mMax": "11.1",
-  "yMax": "50.0"
- },
- "chill": {
-  "now": "-0.3",
-  "min": "-1.7",
-  "minT": "0:19",
-  "mMax": "-5.0",
-  "yMax": "-7.2"
+  "mMin": "997.0"
  },
  "rain": {
-  "now": "0.0",
-  "event": "0.0",
-  "month": "65.0",
-  "year": "781.8"
+  "now": null,
+  "event": null,
+  "month": null,
+  "year": null
  },
  "rate": {
-  "now": "0.0",
-  "max": "0.0",
-  "hour": "0.0",
-  "year": "292.6"
+  "now": null,
+  "max": null,
+  "hour": null,
+  "year": null
  },
  "wind": {
-  "now": "4.8",
-  "dir": "ESE",
-  "max": "9.7",
-  "maxT": "0:09",
-  "avg": "1.6",
-  "gustM": "29.0",
-  "gustY": "70.8"
+  "now": null,
+  "dir": null,
+  "max": null,
+  "maxT": null,
+  "avg": null,
+  "gustM": null,
+  "gustY": null
  },
- "time": "2:34",
+ "time": "2:35",
  "date": "25/12/26",
  "sunrise": "8:03",
  "sunset": "16:45",
- "fetched": "2026-12-25T01:35:33+00:00"
+ "fetched": "2026-12-25T01:36:30+00:00"
 }
